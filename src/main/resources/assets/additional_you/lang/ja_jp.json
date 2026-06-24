@@ -1,0 +1,8 @@
+{
+  "item.additional_you.touhu_death_item": "とうふ",
+  "item.additional_you.name_change_charm": "名称変更チャーム",
+  "item.additional_you.touhu_death_item.tooltip": "亡き者の怨念が詰まった謎の豆腐\n装備すると呪いにより死に至らしめる",
+  "item.additional_you.fps_charm": "FPS晒しチャーム",
+  "item.additional_you.fps_charm.tooltip": "他プレイヤーにFPSを晒すチャーム\n装備するとFPSが表示されるようになる",
+  "item.additional_you.name_change_charm.tooltip": "自分の名前を偽装できるチャーム\n装備するとアイテム名に偽装される"
+}
